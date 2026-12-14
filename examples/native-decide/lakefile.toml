@@ -1,0 +1,13 @@
+name = "nativedecide"
+defaultTargets = ["User"]
+
+[[lean_lib]]
+name = "Heavy"
+# precompileModules = true
+
+[[lean_lib]]
+name = "User"
+
+[[lean_exe]]
+name = "deep"
+root = "Deep"
