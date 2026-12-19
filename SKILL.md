@@ -64,3 +64,9 @@ machine; wall times are from one Linux machine and serve as ratios.
 Some repairs reported for large developments did not reproduce in small examples on this toolchain;
 [recipes/unverified.md](recipes/unverified.md) lists them with what was tried. Treat them as hypotheses
 to measure.
+
+## Repairs that belong to Lean
+
+Some symptoms come from the elaborator, the kernel or the compiler, and a change there would remove them
+for every user; [recipes/lean-side.md](recipes/lean-side.md) classifies the symptoms by where a repair
+could live. The classification is unmeasured.
